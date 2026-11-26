@@ -113,5 +113,9 @@ Se concluir todas as sprints e quiser ir além:
 ## 🤝 Fluxo de Trabalho no Git
 
 1. Crie uma *branch* a partir da `main` para cada sprint (ex: `feat/sprint-1-criaturas`).
-2. Faça *commits* pequenos e descritivos.
+2. Faça *commits* pequenos e descritivos seguindo o padrão **Conventional Commits** com um dos 4 prefixos abaixo:
+   - `feat:` para novas funcionalidades (ex: `feat: add elemental damage calculation`)
+   - `fix:` para correção de bugs (ex: `fix: prevent negative HP when taking damage`)
+   - `refactor:` para melhorias na estrutura do código sem alterar o comportamento (ex: `refactor: extract damage formula to BattleCalculator`)
+   - `docs:` para alterações na documentação (ex: `docs: update sprint 2 rules`)
 3. Ao finalizar a sprint, abra um **Pull Request** para revisão de código antes de fazer o *merge*.
