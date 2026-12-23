@@ -1,23 +1,19 @@
 import model.Creature;
+import service.DamageCalculator;
 import util.ElementType;
+import service.BattleEngine;
 
 public class Main {
     public static void main(String[] args) {
-        Creature pokemon = new Creature("Charmander",ElementType.FIRE, 18,240,150,100,70);
+        Creature pokemon1 = new Creature("Charmander",ElementType.FIRE, 18,240,80,100,70);
+        Creature pokemon2 = new Creature("Bulbasaur", ElementType.GRASS, 20, 210,140,101,80);
 
-        System.out.println(pokemon.getName());
-        pokemon.setName("BOLINHA DE GOLFE");
-        System.out.println(pokemon.getName());
+        BattleEngine batalha = new BattleEngine();
 
-        System.out.println(pokemon.getCurrentHp());
-        pokemon.takeDamage(150);
+        batalha.Battle(pokemon1, pokemon2);
 
-        System.out.println(pokemon.getCurrentHp());
-        pokemon.takeDamage(250);
 
-        System.out.println(pokemon.getCurrentHp());
-
-        System.out.println(pokemon.isAlive());
     }
+
 
 }
