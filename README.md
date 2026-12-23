@@ -55,7 +55,7 @@ Crie a estrutura base dos combatentes da arena.
 Implemente a lógica de ataque e cálculo de dano entre duas criaturas.
 
 **Requisitos:**
-- Criar uma classe `BattleCalculator` responsável por calcular o dano de um ataque.
+- Criar uma classe `DamageCalculator` responsável por calcular o dano de um ataque.
 - **Fórmula base sugerida:** `Dano = (Atacante.attack - Defensor.defense / 2) * MultiplicadorElemental` (garanta que o dano mínimo seja sempre `1`).
 - **Tabela de Multiplicadores Elementais:**
   - `FIRE` causa **2.0x** de dano em `GRASS` e **0.5x** em `WATER`.
